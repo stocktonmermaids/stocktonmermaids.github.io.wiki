@@ -17,5 +17,7 @@ Sliding basics
 Arm Icing
 
 * [Basics](https://www.youtube.com/watch?v=li_jB3FzqHM)
+* [Wrap shoulder](https://www.youtube.com/watch?v=Pj5tXyDCOmc)
+* [Wrap elbow](https://www.youtube.com/watch?v=4v_iBlxE83g)
 
 Need some other ideas on drills? Try one of [these](https://1drv.ms/b/s!Al8FzB2BRQ6Wrw6ZLH1SfpxOk5VR)!
