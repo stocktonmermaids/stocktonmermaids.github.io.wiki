@@ -1,6 +1,7 @@
 ## Venture Academy Softball Page
 
 ### **[Softball Team & Fan Apparel][shop]**
+All orders must be submitted by 2/14!
 
 **You must complete your [player packet][packet] and turn in your [physicals][physical] ASAP!**
 
