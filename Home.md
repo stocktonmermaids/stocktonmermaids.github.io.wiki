@@ -2,7 +2,7 @@
 
 ### **[Softball Team & Fan Apparel](https://fancloth.shop/HJGTD)**
 
-**You must complete your [player packets](https://signnow.com/s/FWfnbDn7) and turn in your physicals ASAP!
+** You must complete your [player packets](https://signnow.com/s/FWfnbDn7) and turn in your physicals ASAP!
 
 ** [Grade Checks](https://www.ventureacademyca.org/uploads/2/2/8/7/22875116/8_grade_check_new_form_090115.docx) are due the first Thursday of each month!
 
