@@ -1,6 +1,8 @@
-Venture Academy Softball Page
+# Venture Academy Softball Page
 
-Homework
+# **[Softball Team & Fan Apparel](https://fancloth.shop/HJGTD)**
+
+### Homework
 
 1/26/2022 - [Lesson 1](HW1)
 
