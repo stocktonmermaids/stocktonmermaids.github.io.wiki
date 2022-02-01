@@ -1,6 +1,6 @@
-# Venture Academy Softball Page
+## Venture Academy Softball Page
 
-# **[Softball Team & Fan Apparel](https://fancloth.shop/HJGTD)**
+### **[Softball Team & Fan Apparel](https://fancloth.shop/HJGTD)**
 
 ### Homework
 
