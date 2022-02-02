@@ -1,11 +1,12 @@
 ## Venture Academy Softball Page
 
-* [Va Softball][softball]
 * **[Softball Team & Fan Apparel][shop]**
   * All orders must be submitted by 2/14!
 * [VA Store][store]
+* [VA Softball][softball]
 * [VA Athletics][athletics]
 * [VA Site][school]
+
 **You must complete your [player packet][packet] and turn in your [physicals][physical] ASAP!**
 
 **[Grade Checks][grades] are due the first Thursday of each month!**
