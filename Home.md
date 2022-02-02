@@ -2,7 +2,7 @@
 
 * **[Softball Team & Fan Apparel][shop]**
   * All orders must be submitted by 2/14!
-* [VA Store][store]
+* [VA Apparel Store][store]
 * [VA Softball][softball]
 * [VA Athletics][athletics]
 * [VA Site][school]
