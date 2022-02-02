@@ -20,6 +20,7 @@
 
 #### Homework
 * [Week 1](HW1)
+* [Week 2](HW2)
 
 Need some other ideas on drills? Try one of [these][drills]!
 
