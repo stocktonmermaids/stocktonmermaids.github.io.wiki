@@ -9,8 +9,8 @@
 * [Stickers](https://www.stickermule.com/products/die-cut-stickers) x100 School/Mascot logo for helmets and players 3"x3"
 
 ### Team Equipment
-* [Player Wrist Bands]()
-* [First Basement Glove]()
+* [Player Wrist Bands](https://www.amazon.com/dp/B07QHZ13S7/?coliid=I1N83TESSGDPXD&colid=1PUFFYH0I41IM&psc=1&ref_=lv_ov_lig_dp_it)
+* [First Base Mitt](https://www.wilson.com/en-us/product/2022-a1000-1620-12-5-fastpitch-first-base-mitt-wbw101035#throwinghand=52622&size=52694)
 * [Bats]() Compost not allow or aluminnim 
-* [Masks]() x6
-* [Socks]() x16
+* [Masks](https://www.dickssportinggoods.com/p/rip-it-adult-defense-pro-softball-face-guard-w-blackout-technology-16rpiadtsbbdfnsvgfcs/16rpiadtsbbdfnsvgfcs) x6
+* [Socks](https://www.dickssportinggoods.com/p/dsg-baseball-socks-2-pack-19qyfu2pkdsgbsbllapa/19qyfu2pkdsgbsbllapa) x16
