@@ -5,6 +5,7 @@
 * [Water](https://sameday.costco.com/product/3466/kirkland-signature-purified-water-40-x-16-9-fl-oz) xlots
 * [Ice Bags](https://www.costco.com/kirkland-signature-10-gallon-wastebasket-liner%2c-clear%2c-500-count.product.100224137.html) x2
 * [Plastic Wrap](https://www.amazon.com/gp/product/B0793GSD39/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1)
+* [Trash Can](https://www.homedepot.com/p/Rubbermaid-Commercial-Products-Brute-32-Gal-Blue-Open-Top-Round-Trash-Can-FG263200BLUE/304545335)
 * [Stencils](https://www.mysafetysign.com/xp5/designer.aspx?wizardid=440187&rv=1) "VA Softball"
 * [Stickers](https://www.stickermule.com/products/die-cut-stickers) x100 School/Mascot logo for helmets and players 3"x3"
 
