@@ -14,4 +14,4 @@
 * [Plastic Wrap](https://www.amazon.com/gp/product/B0793GSD39/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1)
 * [Trash Can](https://www.homedepot.com/p/Rubbermaid-Commercial-Products-Brute-32-Gal-Blue-Open-Top-Round-Trash-Can-FG263200BLUE/304545335)
 * [Stencils](https://www.mysafetysign.com/xp5/designer.aspx?wizardid=440187&rv=1) "VA Softball"
-* [Stickers](https://www.stickermule.com/products/die-cut-stickers) x100 School/Mascot logo for helmets and players 3"x3" [logo](https://www.ventureacademyca.org/uploads/2/2/8/7/22875116/copyright-official.jpg)
+* [Stickers](https://www.stickermule.com/products/die-cut-stickers) x100 3"x3" [logo](https://www.ventureacademyca.org/uploads/2/2/8/7/22875116/copyright-official.jpg)
