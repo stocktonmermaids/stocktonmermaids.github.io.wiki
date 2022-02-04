@@ -8,10 +8,12 @@
 
 ### Recommended
 * Bag
-* Bat
+* Batting helmet w/ face mask
 * Batting gloves
+* Bat
+* Sun glasses
+* Hat/Visor
 * Eye black
-* Hat/Visor, 
 * Navy long sleeve undershirt
 * Sliding pants
-* Any other protective equipment desired (Elbow, Shin, Wrist guards, Ankle, Knee, Wrist braces) 
+* Any other protective equipment desired (Elbow, Shin, Wrist guards; Ankle, Knee, Wrist braces) 
