@@ -6,6 +6,7 @@
 * [Socks](https://www.dickssportinggoods.com/p/dsg-baseball-socks-2-pack-19qyfu2pkdsgbsbllapa/19qyfu2pkdsgbsbllapa) x16 Navy Large
 * [Stencils](https://www.mysafetysign.com/xp5/designer.aspx?wizardid=440187&rv=1) "VA Softball"
 * [Stickers](https://www.stickermule.com/products/die-cut-stickers) x100 3"x3" [logo](https://www.ventureacademyca.org/uploads/2/2/8/7/22875116/copyright-official.jpg)
+* Varsity Letters
 
 ### Player Health
 * [Cooler](https://www.costco.com/igloo-maxcold-latitude-62-quart-rolling-cooler-with-telescoping-handle.product.100657068.html)
