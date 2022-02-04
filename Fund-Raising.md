@@ -7,3 +7,4 @@
 * [Panda Express 20% proceeds](https://community.pandaexpress.com/fundraiser)
 * [Krispy Kreme’s 50% of the proceeds](https://www.krispykreme.com/fundraising/home?gclid=CjwKCAiA3L6PBhBvEiwAINlJ9Cq6DQ1O6o84xrrthXZSDH349SRF3C3TntrHqjSQ2Xwco0aPaGt8jxoCy_cQAvD_BwE)
 * [Double Good Virtual Popcorn Sales 50% proceeds](https://www.doublegood.com/popup/?utm_term=fundraisers%20ideas&utm_medium=cpc&utm_source=google&utm_campaign=fundraising_ideas&source=google&kw=fundraisers%20ideas&gclid=CjwKCAiA3L6PBhBvEiwAINlJ9ImcnLodrniRqX4LMevLnLApLyUcO1WaH7nuFeGVSPIXs3KSd9avSxoCEiUQAvD_BwE)
+* 50/50 Raffle
