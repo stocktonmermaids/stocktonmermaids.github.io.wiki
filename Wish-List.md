@@ -20,6 +20,5 @@
 * [Hose](https://www.amazon.com/MoonLa-Garden-Expandable-Fittings-Strength/dp/B08NB8NXB3/ref=pd_sbs_1/143-2639111-6285218?pd_rd_w=bqQjz&pf_rd_p=4b6b5072-e9bd-4f30-a3af-a1f5d52978ec&pf_rd_r=X7MX6WY2WSFSBHEBHVZ5&pd_rd_r=8450c42d-e431-48d0-a965-713b4281ceaf&pd_rd_wg=49Aw8&pd_rd_i=B08NB8NXB3&th=1) x2
 * [Weed Killer](https://www.homedepot.com/p/Roundup-Roundup-for-Lawns-3-Ready-to-Spray-32-oz-Northern-500881005/300386525) x2
 * [Trash Can](https://www.homedepot.com/p/Rubbermaid-Commercial-Products-Brute-32-Gal-Blue-Open-Top-Round-Trash-Can-FG263200BLUE/304545335)
-* [Marking Wand](https://www.lowes.com/pd/Rust-Oleum-Professional-24-in-Field-and-Pavement-Spray-Paint/3168791?cm_mmc=shp-_-c-_-prd-_-pnt-_-ggl-_-LIA_PNT_219_Interior-Stain-Spray-Paint-_-3168791-_-local-_-0-_-0&ds_rl=1286981&gclid=CjwKCAiAl-6PBhBCEiwAc2GOVDDp7Md0y8t9vByQA6ME_xNsnBsaKxoAbXeghki9jmXdhXKkrPIfuRoC_LcQAvD_BwE&gclsrc=aw.ds)
 * [Marking Paint](https://www.lowes.com/pd/Rust-Oleum-Matte-White-Spray-Paint-Actual-Net-Contents-18-oz/3729741)
 * [Measuring Wheel](https://www.amazon.com/gp/product/B07GQ4RBNX/ref=ox_sc_act_title_1?smid=A2V4QKVJLSJRDE&th=1)
