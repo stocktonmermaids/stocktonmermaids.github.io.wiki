@@ -2,6 +2,7 @@
 * [Play Wrist Bands](https://www.amazon.com/dp/B07QHZ13S7/?coliid=I1N83TESSGDPXD&colid=1PUFFYH0I41IM&psc=1&ref_=lv_ov_lig_dp_it)
 * [First Base Mitt](https://www.wilson.com/en-us/product/2022-a1000-1620-12-5-fastpitch-first-base-mitt-wbw101035#throwinghand=52622&size=52694)
 * [Bats](https://www.dickssportinggoods.com/p/louisville-slugger-proven-fastpitch-bat-2022-13-21lslgprvn13fp22xfpb/21lslgprvn13fp22xfpb) x2 33"
+* [Bat](https://www.dickssportinggoods.com/p/marucci-echo-fastpitch-bat-2020-10-20mccwmrccch10xxxfpb/20mccwmrccch10xxxfpb?length=34%22) x1 34"
 * [Masks](https://www.dickssportinggoods.com/p/rip-it-adult-defense-pro-softball-face-guard-w-blackout-technology-16rpiadtsbbdfnsvgfcs/16rpiadtsbbdfnsvgfcs) x6 Black
 * [Socks](https://www.dickssportinggoods.com/p/dsg-baseball-socks-2-pack-19qyfu2pkdsgbsbllapa/19qyfu2pkdsgbsbllapa) x16 Navy Large
 * [Stencils](https://www.mysafetysign.com/xp5/designer.aspx?wizardid=440187&rv=1) "VA Softball"
