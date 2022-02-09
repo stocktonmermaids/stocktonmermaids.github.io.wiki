@@ -1,4 +1,4 @@
-### Homework Week 3
+### Homework Week 2
 
 * Review these [drills][drills]!
 
