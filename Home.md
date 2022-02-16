@@ -12,8 +12,6 @@
 * First team meeting 2/17 3-5pm location TBD (No practice, stay in school cloths)
 
 #### Team Info
-* **[Softball Team & Fan Apparel][shop]**
-  * All orders must be submitted by 2/14!
 * [VA Apparel Store][store]
 * [VA Softball][softball]
 * [VA Athletics][athletics]
