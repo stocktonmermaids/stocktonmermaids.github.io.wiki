@@ -21,6 +21,7 @@
 * [Week 1](ZHW1)
 * [Week 2](ZHW2)
 * [Week 3](ZHW3)
+* [Week 4](ZHW4)
 
 Need some other ideas on drills? Try one of [these][drills]!
 
