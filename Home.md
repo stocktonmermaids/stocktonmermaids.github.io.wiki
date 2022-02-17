@@ -20,7 +20,7 @@
 #### Homework
 * [Week 1](Basic-Drills)
 * [Week 2](ZHW2)
-* [Week 3](ZHW3)
+* [Week 3](Getting-Tryout-Ready)
 * [Week 4](Rules-of-Softball)
 
 Need some other ideas on drills? Try one of [these][drills]!
