@@ -22,4 +22,3 @@
 * [Weed Killer](https://www.homedepot.com/p/Roundup-Roundup-for-Lawns-3-Ready-to-Spray-32-oz-Northern-500881005/300386525) x2
 * [Trash Can](https://www.homedepot.com/p/Rubbermaid-Commercial-Products-Brute-32-Gal-Blue-Open-Top-Round-Trash-Can-FG263200BLUE/304545335)
 * [Marking Paint](https://www.lowes.com/pd/Rust-Oleum-Matte-White-Spray-Paint-Actual-Net-Contents-18-oz/3729741)
-* [Measuring Wheel](https://www.amazon.com/gp/product/B07GQ4RBNX/ref=ox_sc_act_title_1?smid=A2V4QKVJLSJRDE&th=1)
