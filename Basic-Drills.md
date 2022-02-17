@@ -1,4 +1,4 @@
-### Homework Week 1
+Homework Week 1
 
 Watch these videos and do these drills.
 
