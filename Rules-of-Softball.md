@@ -1,4 +1,5 @@
-### Homework Week 4
+Homework Week 4
+
 * [Beginner's guide to softball](https://www.youtube.com/watch?v=ehD9c_fQ9nE)
 * [Rules of softball](https://www.youtube.com/watch?v=DwVYejPGS-k)
 * [Dropped third strike](https://www.youtube.com/watch?v=ld_TaviBMn8)
