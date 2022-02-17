@@ -18,7 +18,7 @@
 * [VA Site][school]
 
 #### Homework
-* [Week 1](ZHW1)
+* [Week 1](Basic-Drills)
 * [Week 2](ZHW2)
 * [Week 3](ZHW3)
 * [Week 4](Rules-of-Softball)
