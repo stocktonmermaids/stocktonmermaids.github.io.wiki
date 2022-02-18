@@ -6,7 +6,7 @@
 * [Masks](https://www.dickssportinggoods.com/p/rip-it-adult-defense-pro-softball-face-guard-w-blackout-technology-16rpiadtsbbdfnsvgfcs/16rpiadtsbbdfnsvgfcs) x6 Black
 * [Socks](https://www.dickssportinggoods.com/p/dsg-baseball-socks-2-pack-19qyfu2pkdsgbsbllapa/19qyfu2pkdsgbsbllapa) x16 Navy Large
 * [Stencils](https://www.mysafetysign.com/xp5/designer.aspx?wizardid=440187&rv=1) "VA Softball"
-* [Stickers](https://www.stickermule.com/products/die-cut-stickers) x100 3"x3" [logo](https://www.ventureacademyca.org/uploads/2/2/8/7/22875116/copyright-official.jpg)
+* [Stickers](https://www.stickermule.com/products/die-cut-stickers) x100 4"x4" [logo](https://www.ventureacademyca.org/uploads/2/2/8/7/22875116/copyright-official.jpg)
 * Varsity Letters
 
 ### Player Health
