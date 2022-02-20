@@ -2,7 +2,7 @@
 
 | Number | Player | Position | Grade |
 | --- | --- | --- | --- |
-|  0 | Espy        | P     |  9 |
+|  0 | Espy        | P/IF  |  9 |
 |  1 | Nina        | C/IF  | 11 |
 |  3 | Cam         | OF    | 10 |
 |  4 | Crystal     | OF    | 11 |
@@ -12,9 +12,9 @@
 | 12 | Penny       | OF    | 11 |
 | 13 | **Eden**    | OF/IF | 11 |
 | 16 | Merissa     | OF    |  9 |
-| 20 | Chia        | P     | 10 |
+| 20 | Chia        | P/IF  | 10 |
 | 21 | Arii        | IF    | 10 |
 | 32 | Vanessa     | OF    | 10 |
 | 35 | Share Bear  | OF    | 10 |
 | 44 | **Samurai** | C/IF  | 10 |
-| 45 | Yaya        | P     | 10 |
+| 45 | Yaya        | P/IF  | 10 |
