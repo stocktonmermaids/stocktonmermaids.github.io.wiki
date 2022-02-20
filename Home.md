@@ -6,12 +6,10 @@
 
 #### Practice Info
 * Practices are Monday – Friday 3:00pm – 5:00pm unless a game day.
+  * Friday Funday pitchers and catchers required
   * Practice attire is softball attire. (Softball pants w/ belt, softball socks, tee shirt, and cleats) 
-* Try outs are 2/14/22 – 2/16/22
-* Final roaster will be announced at practice 2/16 and on this [site](Roster).
-* First team meeting 2/17 3-5pm location TBD (No practice, stay in school cloths)
 
-#### Team Info
+#### Team Links
 * [VA Apparel Store][store]
 * [VA Softball][softball]
 * [VA Athletics][athletics]
