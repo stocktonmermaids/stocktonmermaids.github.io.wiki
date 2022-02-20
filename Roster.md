@@ -7,6 +7,7 @@
 |  3 | Cam         | OF    | 10 |
 |  4 | Crystal     | OF    | 11 |
 |  5 | Lina        | OF    | 11 |
+|  7 | Leah        | BG    |  3 |
 | 10 | **Dory**    | IF/C  | 10 |
 | 11 | Care Bear   | OF    |  9 |
 | 12 | Penny       | OF    | 11 |
