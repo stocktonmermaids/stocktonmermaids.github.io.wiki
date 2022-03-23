@@ -13,6 +13,7 @@
 | 12 | Penny       | OF    | 11 |
 | 13 | **Eden**    | OF/IF | 11 |
 | 16 | Merissa     | OF    |  9 |
+| 17 | Mariah      | OF    |  9 |
 | 20 | Chia        | P/IF  | 10 |
 | 21 | Arii        | IF    | 10 |
 | 32 | Vanessa     | OF    | 10 |
