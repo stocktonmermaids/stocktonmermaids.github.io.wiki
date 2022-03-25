@@ -26,4 +26,4 @@ Need some other ideas on drills? Try one of [these][drills]!
 [store]: http://www.vamustangs.com/
 [athletics]: https://www.ventureacademyca.org/athletics.html
 [school]: https://www.ventureacademyca.org
-[wiki]: shorturl.at/kyGJR
+[wiki]: http://shorturl.at/kyGJR
