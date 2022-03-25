@@ -3,7 +3,7 @@
 #### Due Now
 ```diff
 - You must complete your player packet and turn in your physical before you may participate!
-- Grade Checks are due the first Thursday of each Month!
+- Grade checks are due the first Thursday of each month!
 ```
 
 * [player packet][packet]
