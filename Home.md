@@ -6,13 +6,13 @@
 - Grade checks are due the first Thursday of each month!
 ```
 
-* [player packet][packet]
-* [physicals form][physical]
+* [Player packet][packet]
+* [physical form][physical]
 * [Grade check form][grades]
 
 
 #### Practice Info
-* Practices are Monday – Friday 3:00pm – 5:00pm unless a game day.
+* Practices are Monday – Friday 2:45pm – 5:00pm unless a game day.
 * Practice attire is softball attire. (Softball pants w/ belt, softball socks, tee shirt, and cleats) 
 
 #### Team Links
