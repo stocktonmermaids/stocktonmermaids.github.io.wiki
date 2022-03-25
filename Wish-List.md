@@ -12,7 +12,7 @@
 * [Cooler](https://www.costco.com/igloo-maxcold-latitude-62-quart-rolling-cooler-with-telescoping-handle.product.100657068.html)
 * [Plastic Wrap](https://www.amazon.com/gp/product/B0793GSD39/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1)
 * Water / Gatorade / Protein Drinks 
-* Granola Bars / Protein Bars/ Cliff Bars
+* Granola Bars / Protein Bars / Cliff Bars
 
 ### Field Equipment 
 * [Wagon](https://www.homedepot.com/p/GORILLA-CARTS-4-cu-ft-Steel-Utility-Cart-GCG-2140/309542653)
