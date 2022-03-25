@@ -6,7 +6,6 @@
 
 #### Practice Info
 * Practices are Monday – Friday 3:00pm – 5:00pm unless a game day.
-  * Friday Funday pitchers and catchers required
   * Practice attire is softball attire. (Softball pants w/ belt, softball socks, tee shirt, and cleats) 
 
 #### Team Links
@@ -15,19 +14,13 @@
 * [VA Athletics][athletics]
 * [VA Site][school]
 
-#### Homework
-* [Week 1](Basic-Drills)
-* [Week 2](Drill-Cards)
-* [Week 3](Getting-Tryout-Ready)
-* [Week 4](Rules-of-Softball)
-
 Need some other ideas on drills? Try one of [these][drills]!
 
 [shop]: https://fancloth.shop/HJGTD
 [packet]: https://signnow.com/s/FWfnbDn7
 [physical]: https://www.ventureacademyca.org/uploads/2/2/8/7/22875116/9_-_physical_atc_form_-_new_8-1-17.doc
 [grades]: https://www.ventureacademyca.org/uploads/2/2/8/7/22875116/8_grade_check_new_form_090115.docx
-[drills]:https://1drv.ms/b/s!Al8FzB2BRQ6Wrw6ZLH1SfpxOk5VR
+[drills]: https://1drv.ms/b/s!Al8FzB2BRQ6Wrw6ZLH1SfpxOk5VR
 [softball]: https://www.ventureacademyca.org/softball.html
 [store]: http://www.vamustangs.com/
 [athletics]: https://www.ventureacademyca.org/athletics.html
