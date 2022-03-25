@@ -9,6 +9,7 @@
   * Practice attire is softball attire. (Softball pants w/ belt, softball socks, tee shirt, and cleats) 
 
 #### Team Links
+* [VA Softball Wiki][wiki]
 * [VA Apparel Store][store]
 * [VA Softball][softball]
 * [VA Athletics][athletics]
@@ -25,3 +26,4 @@ Need some other ideas on drills? Try one of [these][drills]!
 [store]: http://www.vamustangs.com/
 [athletics]: https://www.ventureacademyca.org/athletics.html
 [school]: https://www.ventureacademyca.org
+[wiki]: shorturl.at/kyGJR
