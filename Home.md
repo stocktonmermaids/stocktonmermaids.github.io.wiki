@@ -1,12 +1,13 @@
 ## Venture Academy Softball Page
 
 #### Due Now
+<span style="color: red;">text</span>
 * **You must complete your [player packet][packet] and turn in your [physicals][physical] ASAP!**
 * **[Grade Checks][grades] are due the first Thursday of each month!**
 
 #### Practice Info
 * Practices are Monday – Friday 3:00pm – 5:00pm unless a game day.
-  * Practice attire is softball attire. (Softball pants w/ belt, softball socks, tee shirt, and cleats) 
+* Practice attire is softball attire. (Softball pants w/ belt, softball socks, tee shirt, and cleats) 
 
 #### Team Links
 * [VA Softball Wiki][wiki]
