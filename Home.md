@@ -1,9 +1,15 @@
 ## Venture Academy Softball Page
 
 #### Due Now
-<span style="color: red;">text</span>
-* **You must complete your [player packet][packet] and turn in your [physicals][physical] ASAP!**
-* **[Grade Checks][grades] are due the first Thursday of each month!**
+```diff
+- You must complete your player packet and turn in your physical before you may participate!
+- Grade Checks are due the first Thursday of each Month!
+```
+
+* [player packet][packet]
+* [physicals form][physical]
+* [Grade check form][grades]
+
 
 #### Practice Info
 * Practices are Monday – Friday 3:00pm – 5:00pm unless a game day.
@@ -16,7 +22,7 @@
 * [VA Athletics][athletics]
 * [VA Site][school]
 
-Need some other ideas on drills? Try one of [these][drills]!
+#### Need some other ideas on drills? Try one of [these][drills]!
 
 [shop]: https://fancloth.shop/HJGTD
 [packet]: https://signnow.com/s/FWfnbDn7
