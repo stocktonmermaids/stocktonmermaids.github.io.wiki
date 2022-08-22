@@ -17,7 +17,7 @@
 
 ### Field Equipment 
 * [Wagon](https://www.homedepot.com/p/GORILLA-CARTS-4-cu-ft-Steel-Utility-Cart-GCG-2140/309542653)
-* [Benchs](https://www.costco.com/lifetime-6'-fold-in-half-table-with-2-fold-in-half-benches.product.100102691.html) (w/ free table)
+* [Benchs](https://www.costco.com/core-6'-fold-in-half-bench%2c-2-pack.product.100753414.html)
 * [Hose](https://www.amazon.com/MoonLa-Garden-Expandable-Fittings-Strength/dp/B08NB8NXB3/ref=pd_sbs_1/143-2639111-6285218?pd_rd_w=bqQjz&pf_rd_p=4b6b5072-e9bd-4f30-a3af-a1f5d52978ec&pf_rd_r=X7MX6WY2WSFSBHEBHVZ5&pd_rd_r=8450c42d-e431-48d0-a965-713b4281ceaf&pd_rd_wg=49Aw8&pd_rd_i=B08NB8NXB3&th=1) x2
 * [Weed Killer](https://www.homedepot.com/p/Roundup-Roundup-for-Lawns-3-Ready-to-Spray-32-oz-Northern-500881005/300386525) x2
 * [Marking Paint](https://www.lowes.com/pd/Rust-Oleum-Matte-White-Spray-Paint-Actual-Net-Contents-18-oz/3729741)
