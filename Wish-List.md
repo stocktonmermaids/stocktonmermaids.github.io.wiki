@@ -1,5 +1,5 @@
 ### Player Equipment
-* [Catchers Mitt](https://www.wilson.com/en-us/product/2022-a1000-cm33-33-fastpitch-catcher-s-mitt-wbw100780#throwinghand=52622&size=52637)
+
 * [First Base Mitt](https://www.wilson.com/en-us/product/2022-a1000-1620-12-5-fastpitch-first-base-mitt-wbw101035#throwinghand=52622&size=52694)
 * [Bats](https://www.dickssportinggoods.com/p/louisville-slugger-proven-fastpitch-bat-2022-13-21lslgprvn13fp22xfpb/21lslgprvn13fp22xfpb) x2 33"
 * [Bat](https://www.dickssportinggoods.com/p/marucci-echo-fastpitch-bat-2020-10-20mccwmrccch10xxxfpb/20mccwmrccch10xxxfpb?length=34%22) x1 34"
@@ -9,6 +9,7 @@
 * [Stickers](https://www.stickermule.com/products/die-cut-stickers) x100 4"x4" [logo](https://www.ventureacademyca.org/uploads/2/2/8/7/22875116/copyright-official.jpg)
 
 ### Player Health
+
 * [Cooler](https://www.costco.com/igloo-maxcold-latitude-62-quart-rolling-cooler-with-telescoping-handle.product.100657068.html)
 * [Plastic Wrap](https://www.amazon.com/gp/product/B0793GSD39/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1)
 * Water / Gatorade / Protein Drinks 
