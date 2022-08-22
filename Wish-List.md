@@ -10,7 +10,7 @@
 
 ### Player Health
 
-* [Cooler](https://www.costco.com/igloo-maxcold-latitude-62-quart-rolling-cooler-with-telescoping-handle.product.100657068.html)
+* [Cooler](https://www.costco.com/igloo-90-quart-maxcold-latitude-flip-and-tow-wheeled-cooler.product.100893167.html)
 * [Plastic Wrap](https://www.amazon.com/gp/product/B0793GSD39/ref=ox_sc_act_title_1?smid=ATVPDKIKX0DER&psc=1)
 * Water / Gatorade / Protein Drinks 
 * Granola Bars / Protein Bars / Cliff Bars
