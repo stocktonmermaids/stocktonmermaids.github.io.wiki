@@ -12,7 +12,7 @@
 
 #### Communication app
 * [Heja][heja]
-* Team Code: ZF517193
+* Team Code: WI495799
 
 #### Practice Info
 * Practices are Monday – Thursday 3:30pm – 5:30pm
@@ -37,4 +37,4 @@
 [athletics]: https://www.ventureacademyca.org/athletics.html
 [school]: https://www.ventureacademyca.org
 [wiki]: http://shorturl.at/kyGJR
-[heja]: https://heja.io/download/ZF517193
+[heja]: https://heja.io/download/WI495799
