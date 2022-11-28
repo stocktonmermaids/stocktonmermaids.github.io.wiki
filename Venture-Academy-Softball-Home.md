@@ -12,7 +12,7 @@
 
 
 #### Practice Info
-* Practices are Monday – Friday 2:45pm – 5:00pm unless a game day.
+* Practices are Monday – Thursday 3:30pm – 5:30pm
 * Practice attire is softball attire. (Softball pants w/ belt, softball socks, tee shirt, and cleats) 
 
 #### Team Links
