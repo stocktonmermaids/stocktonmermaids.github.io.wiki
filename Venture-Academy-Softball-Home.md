@@ -8,7 +8,9 @@
 
 * [Player packet][packet]
 * [physical form][physical]
+* [All submitted packets & physicals][physicalssubmitted]
 * [Grade check form][grades]
+* [Softball submitted forms][softballsubmitted]
 
 #### Communication app
 * [Heja][heja]
@@ -31,6 +33,8 @@
 [packet]: https://signnow.com/s/79hDAJVO?name_formula=Athletics%20Packet%2022-23%7CText_1%7CDate_13
 [physical]: https://www.ventureacademyca.org/uploads/2/2/8/7/22875116/9_-_physical_atc_form_-_new_8-1-17.doc
 [grades]: https://www.ventureacademyca.org/uploads/2/2/8/7/22875116/8_grade_check_new_form_090115.docx
+[softballsubmitted]: https://docs.google.com/spreadsheets/d/1kwW6jvqyN-qF5jwebavVK7nM4j8mOBZjiiEaC70HG-M/edit#gid=0
+[physicalssubmitted]: https://docs.google.com/spreadsheets/d/1OTCzZH2wkof6cciw0s-qJPGOTrhj8lBTu8IrdOzv5g4/edit#gid=0
 [drills]: https://1drv.ms/b/s!Al8FzB2BRQ6Wrw6ZLH1SfpxOk5VR
 [softball]: https://www.ventureacademyca.org/softball.html
 [store]: http://www.vamustangs.com/
