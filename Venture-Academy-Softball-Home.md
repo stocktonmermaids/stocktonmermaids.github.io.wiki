@@ -28,7 +28,7 @@
 #### Need some other ideas on drills? Try one of [these][drills]!
 
 [shop]: https://fancloth.shop/HJGTD
-[packet]: https://signnow.com/s/FWfnbDn7
+[packet]: https://signnow.com/s/79hDAJVO?name_formula=Athletics%20Packet%2022-23%7CText_1%7CDate_13
 [physical]: https://www.ventureacademyca.org/uploads/2/2/8/7/22875116/9_-_physical_atc_form_-_new_8-1-17.doc
 [grades]: https://www.ventureacademyca.org/uploads/2/2/8/7/22875116/8_grade_check_new_form_090115.docx
 [drills]: https://1drv.ms/b/s!Al8FzB2BRQ6Wrw6ZLH1SfpxOk5VR
