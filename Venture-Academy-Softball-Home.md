@@ -17,7 +17,7 @@
 * Team Code: WI495799
 
 #### Practice Info
-* Practices are Monday – Thursday 3:30pm – 5:30pm
+* Practices are Monday – Thursday 3:15pm – 5:00pm
 * Practice attire is softball attire. (Softball pants w/ belt, softball socks, tee shirt, and cleats) 
 
 #### Team Links
