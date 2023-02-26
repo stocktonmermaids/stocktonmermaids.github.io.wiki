@@ -40,5 +40,4 @@
 [store]: http://www.vamustangs.com/
 [athletics]: https://www.ventureacademyca.org/athletics.html
 [school]: https://www.ventureacademyca.org
-[wiki]: http://shorturl.at/kyGJR
 [heja]: https://heja.io/download/WI495799
