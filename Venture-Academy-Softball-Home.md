@@ -21,7 +21,6 @@
 * Practice attire is softball attire. (Softball pants w/ belt, softball socks, tee shirt, and cleats) 
 
 #### Team Links
-* [VA Softball Wiki][wiki]
 * [VA Apparel Store][store]
 * [VA Softball][softball]
 * [VA Athletics][athletics]
