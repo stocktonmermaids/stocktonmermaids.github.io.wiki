@@ -17,8 +17,9 @@
 * Team Code: WI-495799
 
 #### Practice Info
-* Practices are Monday – Thursday 3:30pm – 5:00pm (4:30 - 6pm after Daylight Savings 3/11/24)
+* Practices are Monday – Thursday 3:30pm – 5:00pm on the Field (4:30pm - 6:00pm after Daylight Savings 3/11/24)
 * Practice attire is softball attire. (Softball pants w/ belt, softball socks, tee shirt, and cleats) 
+* Practices on Wednesdays are in the Batting Cages / Weight Room (Turf/Tennis Shoes)
 
 #### Team Links
 * [VA Apparel Store][store]
