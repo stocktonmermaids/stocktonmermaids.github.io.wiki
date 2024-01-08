@@ -8,8 +8,9 @@
 
 * [Player packet][packet]
 * [physical form][physical]
-* [All submitted packets & physicals][physicalssubmitted]
 * [Grade check form][grades]
+
+* [All submitted packets & physicals][physicalssubmitted]
 * [Softball submitted forms][softballsubmitted]
 
 #### Communication app
