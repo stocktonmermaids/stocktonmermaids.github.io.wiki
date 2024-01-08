@@ -26,6 +26,7 @@
 * [VA Softball][softball]
 * [VA Athletics][athletics]
 * [VA Site][school]
+* [Maxpreps][maxpreps]
 
 #### Page Links
 * [Basic Drills](Basic-Drills)
@@ -49,3 +50,4 @@
 [athletics]: https://www.ventureacademyca.org/athletics.html
 [school]: https://www.ventureacademyca.org
 [heja]: https://heja.io/download/WI495799
+[maxpreps]: https://www.maxpreps.com/ca/stockton/venture-academy-mustangs/softball/
