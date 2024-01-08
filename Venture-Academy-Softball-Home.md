@@ -14,7 +14,7 @@
 
 #### Communication app
 * [Heja][heja]
-* Team Code: WI495799
+* Team Code: WI-495799
 
 #### Practice Info
 * Practices are Monday – Thursday 3:15pm – 5:00pm
