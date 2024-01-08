@@ -28,6 +28,13 @@
 
 #### Page Links
 * [Basic Drills](Basic-Drills)
+* [Equipment](Equipment)
+* [Getting Tryout Ready](Getting-Tryout-Ready)
+* [Rules of Softball](Rules-of-Softball)
+* [Drills](Venture-Academy-Homework)
+* [Sliding Basics](Sliding-Basics)
+* [Health Basics](Health-Basics)
+
 
 [shop]: https://fancloth.shop/HJGTD
 [packet]: https://signnow.com/s/nmCWGkKv
