@@ -26,7 +26,8 @@
 * [VA Athletics][athletics]
 * [VA Site][school]
 
-#### Need some other ideas on drills? Try one of [these][drills]!
+#### Page Links
+* [Basic Drills](Basic-Drills)
 
 [shop]: https://fancloth.shop/HJGTD
 [packet]: https://signnow.com/s/nmCWGkKv
