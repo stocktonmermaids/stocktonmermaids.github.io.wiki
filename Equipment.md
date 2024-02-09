@@ -1,7 +1,7 @@
 Required
-* White Pants 
-* Navy Belt
-* Navy Socks
+* Black Pants 
+* White or Black Belt
+* White Socks
 * Face Guard (Metal or plastic)
 * Glove
 * Cleats
