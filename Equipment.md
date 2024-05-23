@@ -1,8 +1,11 @@
 Required
+* $50 Uniform package
 * White game pants w, navy stripe
 * Grey practice pants w/ navy stripe
-* Navy belts
-* Navy socks
+* Navy practice shirt
+* Navy game and practice belts
+* Navy game and practice socks
+* Black practice shorts
 * Glove
 * Cleats
 
@@ -16,6 +19,7 @@ Recommended
 * Batting helmet w/ face mask
 * Batting gloves
 * Composite bat
+* Alloy bat (batting cages)
 * Face Guard (Metal or plastic)
 * Sun glasses
 * Hat/Visor
